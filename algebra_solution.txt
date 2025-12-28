@@ -1,0 +1,44 @@
+### Algebra Problem Solution: Multiplying 155 by 1555
+
+To multiply 155 by 1555, you can use the long multiplication method. Here's a step-by-step breakdown of the process:
+
+#### Step 1: Multiply 155 by each digit of 1555
+
+1. Multiply 155 by the first digit (from right) of 1555, which is 5:
+   
+   \(
+   155 \times 5 = 775
+   \)
+
+2. Multiply 155 by the second digit (5) and shift one position to the left:
+
+   \(
+   155 \times 5 = 775 \,\text{(shift one position to the left)}
+   \)  becomes 7750
+
+3. Multiply 155 by the third digit (5) and shift two positions to the left:
+
+   \(
+   155 \times 5 = 775 \,\text{(shift two positions to the left)}
+   \) becomes 77500
+
+4. Multiply 155 by the fourth digit (1) and shift three positions to the left:
+
+   \(
+   155 \times 1 = 155 \,\text{(shift three positions to the left)}
+   \) becomes 155000
+
+#### Step 2: Add the results from Step 1
+
+\[
+\begin{array}{r}
+    775\\
+  + 7750\\
+ + 77500\\
++155000\\
+\hline
+240725\\
+\end{array}
+\]
+
+Therefore, \(155 \times 1555 = 240,725\).
